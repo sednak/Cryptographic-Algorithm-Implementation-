@@ -1,5 +1,5 @@
 # Cryptographic-Algorithm-Implementation-
-# Cryptographic Algorithm Implementation
+
 
 ## Project Overview
 This project focuses on the implementation and demonstration of cryptographic algorithms used for secure data communication. It explores three widely used encryption algorithms: AES, DES and RSA.
